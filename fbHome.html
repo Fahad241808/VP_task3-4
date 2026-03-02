@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facebook Dark Homepage</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    <style>
+        body {
+            background-color: #18191a;
+            font-family: Arial, sans-serif;
+            color: #e4e6eb;
+        }
+
+        /* Navbar */
+        .navbar-custom {
+            background-color: #242526;
+        }
+        .navbar-custom .navbar-brand {
+            color: #1877f2;
+            font-weight: bold;
+            font-size: 28px;
+        }
+        .navbar-custom .nav-link {
+            color: #e4e6eb;
+            margin-left: 15px;
+        }
+        .navbar-custom .form-control {
+            border-radius: 20px;
+            background-color: #3a3b3c;
+            border: none;
+            color: #e4e6eb;
+        }
+        .navbar-custom .form-control:focus {
+            box-shadow: none;
+            border: 1px solid #1877f2;
+        }
+
+        /* Sidebar */
+        .sidebar, .right-sidebar {
+            background-color: #242526;
+            border-radius: 12px;
+            padding: 15px;
+            margin-bottom: 15px;
+        }
+        .sidebar h5, .right-sidebar h5 {
+            font-weight: bold;
+            color: #e4e6eb;
+        }
+        .sidebar a, .right-sidebar a {
+            text-decoration: none;
+            color: #e4e6eb;
+            display: block;
+            margin: 5px 0;
+            border-radius: 6px;
+            padding: 5px;
+        }
+        .sidebar a:hover, .right-sidebar a:hover {
+            background-color: #3a3b3c;
+        }
+
+        /* Feed */
+        .post-card {
+            background-color: #242526;
+            border-radius: 12px;
+            padding: 15px;
+            margin-bottom: 15px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+        }
+        .post-card .post-header img {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            margin-right: 10px;
+        }
+        .post-card img.post-image {
+            width: 100%;
+            border-radius: 12px;
+            margin-top: 10px;
+        }
+
+        /* Post action buttons */
+        .post-actions {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 10px;
+            color: #e4e6eb;
+        }
+        .post-actions .action-btn {
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+            font-weight: 500;
+        }
+        .post-actions .action-btn i {
+            margin-right: 6px;
+        }
+        .post-actions .action-btn:hover {
+            color: #1877f2;
+        }
+
+        /* Input box for new post */
+        .new-post-input {
+            background-color: #3a3b3c;
+            border-radius: 25px;
+            padding: 12px 20px;
+            color: #e4e6eb;
+            border: none;
+            width: 100%;
+        }
+        .new-post-input:focus {
+            outline: none;
+            border: 1px solid #1877f2;
+            box-shadow: none;
+        }
+
+        /* Footer */
+        .footer-text {
+            text-align: center;
+            margin-top: 30px;
+            color: #b0b3b8;
+            font-size: 14px;
+        }
+        hr {
+            border-top: 1px solid #3e4042;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-custom px-4 py-2">
+        <a class="navbar-brand" href="#">facebook</a>
+        <form class="d-flex ms-3">
+            <input class="form-control me-2" type="search" placeholder="Search Facebook" aria-label="Search">
+        </form>
+        <div class="ms-auto d-flex align-items-center">
+            <a class="nav-link" href="#"><i class="bi bi-house-door-fill fs-5"></i></a>
+            <a class="nav-link" href="#"><i class="bi bi-people-fill fs-5"></i></a>
+            <a class="nav-link" href="#"><i class="bi bi-chat-dots-fill fs-5"></i></a>
+            <a class="nav-link" href="#"><i class="bi bi-bell-fill fs-5"></i></a>
+            <a class="nav-link" href="#"><i class="bi bi-caret-down-fill fs-5"></i></a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container mt-4">
+        <div class="row">
+            <!-- Left Sidebar -->
+            <div class="col-md-3">
+                <div class="sidebar">
+                    <h5>Your Profile</h5>
+                    <a href="#">Profile</a>
+                    <a href="#">Friends</a>
+                    <a href="#">Groups</a>
+                    <a href="#">Marketplace</a>
+                </div>
+                <div class="sidebar">
+                    <h5>Shortcuts</h5>
+                    <a href="#">Gaming</a>
+                    <a href="#">Events</a>
+                    <a href="#">Memories</a>
+                </div>
+            </div>
+
+            <!-- Feed -->
+            <div class="col-md-6">
+                <!-- New Post Input -->
+                <div class="post-card mb-4">
+                    <div class="d-flex align-items-center">
+                        <img src="https://via.placeholder.com/45" alt="User">
+                        <input type="text" class="new-post-input ms-2" placeholder="What's on your mind?">
+                    </div>
+                </div>
+
+                <!-- Sample Post -->
+                <div class="post-card">
+                    <div class="d-flex post-header align-items-center mb-2">
+                        <img src="https://via.placeholder.com/45" alt="User">
+                        <div>
+                            <strong>Talha</strong><br>
+                            <small>1 hrs ago</small>
+                        </div>
+                    </div>
+                    <p>Loving this new VP task today!</p>
+                    <div class="post-actions">
+                        <div class="action-btn"><i class="bi bi-hand-thumbs-up"></i> Like</div>
+                        <div class="action-btn"><i class="bi bi-chat"></i> Comment</div>
+                        <div class="action-btn"><i class="bi bi-share"></i> Share</div>
+                    </div>
+                </div>
+                <div class="post-card">
+                    <div class="d-flex post-header align-items-center mb-2">
+                        <img src="https://via.placeholder.com/45" alt="User">
+                        <div>
+                            <strong>Abdullah</strong><br>
+                            <small>2 hrs ago</small>
+                        </div>
+                    </div>
+                    <p>Had an amazing day!</p>
+                    <img src="https://via.placeholder.com/500x300" alt="Post Image" class="post-image">
+                    <div class="post-actions">
+                        <div class="action-btn"><i class="bi bi-hand-thumbs-up"></i> Like</div>
+                        <div class="action-btn"><i class="bi bi-chat"></i> Comment</div>
+                        <div class="action-btn"><i class="bi bi-share"></i> Share</div>
+                    </div>
+                </div>
+
+                <div class="post-card">
+                    <div class="d-flex post-header align-items-center mb-2">
+                        <img src="https://via.placeholder.com/45" alt="User">
+                        <div>
+                            <strong>Ali </strong><br>
+                            <small>5 hrs ago</small>
+                        </div>
+                    </div>
+                    <p>Loving this new recipe I tried today!</p>
+                    <div class="post-actions">
+                        <div class="action-btn"><i class="bi bi-hand-thumbs-up"></i> Like</div>
+                        <div class="action-btn"><i class="bi bi-chat"></i> Comment</div>
+                        <div class="action-btn"><i class="bi bi-share"></i> Share</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Sidebar -->
+            <div class="col-md-3">
+                <div class="right-sidebar">
+                    <h5>Friend Suggestions</h5>
+                    <a href="#">Alice Johnson</a>
+                    <a href="#">Michael Lee</a>
+                    <a href="#">Sara Parker</a>
+                </div>
+                <div class="right-sidebar mt-3">
+                    <h5>Trends</h5>
+                    <a href="#">#WebDevelopment</a>
+                    <a href="#">#Bootstrap</a>
+                    <a href="#">#HTMLCSS</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer-text">
+        <p>Facebook helps you connect and share with the people in your life.</p>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
